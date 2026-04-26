@@ -1,0 +1,54 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+bin/
+obj/
+**/bin/
+**/obj/
+
+# NuGet
+*.nupkg
+packages/
+project.assets.json
+
+# Rider / VS Code / IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Publish output
+publish/
+
+# Dotnet build outputs
+*.dll
+*.exe
+*.pdb
+
+# User secrets
+secrets.json
+
+# Ignore resharper files
+_ReSharper*/
+*.DotSettings.user
+
+# Mobile build artifacts
+*.apk
+*.ap_
+*.aab
+
+# Keep workspace clean — add project-specific ignores below
+# e.g. /MyApp/obj/debug/ or *.userprefs
